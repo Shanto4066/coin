@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recurring Invoice</title>
+    <!-- Add Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        @media print {
+            .page-break {
+                page-break-before: always;
+            }
+        }
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .invoice {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        h3 {
+            font-weight: 500;
+            color: #2c3e50;
+            font-size: 20px;
+        }
+        .header h3 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        .header p {
+            font-size: 14px;
+            color: #666;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-size: 15px;
+        }
+        .card-info h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .card-info p {
+            font-size: 14px;
+        }
+        .electronic-signature {
+            font-size: 13px;
+            color: #666;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .copilot-icon {
+            width: 180px;
+            height: 25px;
+        }
+        .card-info {
+            background: #f5f5f5;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .electronic-signature {
+            margin-top: 30px;
+            font-style: italic;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        td:nth-child(3), /* Quantity column */
+        td:nth-child(4), /* Rate column */
+        td:nth-child(5), /* Amount column */
+        th:nth-child(3), /* Quantity header */
+        th:nth-child(4), /* Rate header */
+        th:nth-child(5) { /* Amount header */
+            text-align: right;
+        }
+        tr:last-child td[colspan="4"] { /* Total row */
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <!-- Page 1 -->
+    <div class="invoice">
+        <div class="header">
+            <img src="GitHub_Copilot_logo.svg.png" alt="GitHub Copilot" class="copilot-icon">
+            <div>
+                <h3>INVOICE #4678223</h3>
+                <p>Date: June 9, 2025</p>
+            </div>
+        </div>
+
+        <div class="billing-info">
+            <h3>Bill To:</h3>
+            <p>Md Shakaouth Hossain<br>
+            Gulshan<br>
+            Bangladesh</p>
+        </div>
+
+        <table>
+            <tr>
+                <th>Serial No.</th>
+                <th>Description</th>
+                <th>Quantity</th>
+                <th>Rate</th>
+                <th>Amount</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Subscription fee</td>
+                <td>1</td>
+                <td>$10.00</td>
+                <td>$10.00</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Card Processing fee</td>
+                <td>1</td>
+                <td>$1.50</td>
+                <td>$1.50</td>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align: right; padding-right: 15px;"><strong>Total:</strong></td>
+                <td style="text-align: right;">$11.50</td>
+            </tr>
+        </table>
+
+        <div class="card-info">
+            <h4>Payment Information</h4>
+            <p>Card Type: Visa<br>
+            <p>Name: Md Shakaouth Hossain<br>
+            Card Number: XXXX XXXX XXXX 0145<br></p>
+        </div>
+
+        <div class="electronic-signature">
+            <p>Electronic invoice<br>
+            <p>Generated: 2025-06-09 01:14 PM Bangladesh Standard Time</p>
+        </div>
+    </div>
+
+</body>
+</html>
